@@ -1,6 +1,10 @@
 backend:
-  name: git-gateway
+  name: github
+  repo: jawadahmad-sec/jawad-ahmad-portfolio
   branch: main
+  # Enable GitHub OAuth - requires GitHub OAuth App configured at:
+  # https://github.com/settings/developers
+  # Add redirect URI: https://jawadahmad-sec.github.io/jawad-ahmad-portfolio/admin/
 
 media_folder: ""
 public_folder: ""
