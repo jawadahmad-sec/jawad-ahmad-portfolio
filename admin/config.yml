@@ -1,0 +1,129 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: ""
+public_folder: ""
+
+site_url: https://jawadahmad-sec.github.io/jawad-ahmad-portfolio/
+logo_url: https://jawadahmad-sec.github.io/jawad-ahmad-portfolio/profile.jpg
+
+collections:
+  - name: "profile"
+    label: "Profile"
+    files:
+      - name: "profile"
+        label: "Profile Info"
+        file: "index.html"
+        fields:
+          - {label: "Name", name: "name", widget: "string", pattern: ['^[A-Za-z\\s]+$', 'Only letters and spaces allowed']}
+          - {label: "Title", name: "title", widget: "string"}
+          - {label: "University", name: "university", widget: "string"}
+          - {label: "Semester", name: "semester", widget: "string"}
+          - {label: "Bio", name: "bio", widget: "text"}
+          - {label: "Profile Image", name: "profile_image", widget: "image", required: false}
+          - {label: "CV File", name: "cv_file", widget: "file", required: false, media_library: {config: {multiple: false}}}
+
+  - name: "about"
+    label: "About Section"
+    files:
+      - name: "about"
+        label: "About Content"
+        file: "index.html"
+        fields:
+          - {label: "About Text", name: "about_text", widget: "markdown"}
+          - label: "Skills"
+            name: "skills"
+            widget: "list"
+            field: {label: "Skill", name: "skill", widget: "string"}
+
+  - name: "fyp"
+    label: "Final Year Project"
+    files:
+      - name: "fyp"
+        label: "FYP Content"
+        file: "index.html"
+        fields:
+          - {label: "Status Badge", name: "status_badge", widget: "string"}
+          - {label: "Project Title", name: "title", widget: "string"}
+          - {label: "Description", name: "description", widget: "markdown"}
+          - {label: "Research Question", name: "research_question", widget: "text"}
+          - {label: "Research Question Detail", name: "research_detail", widget: "markdown"}
+          - label: "Current Status Items"
+            name: "current_status"
+            widget: "list"
+            fields:
+              - {label: "Item", name: "item", widget: "string"}
+          - label: "What I Built"
+            name: "what_i_built"
+            widget: "list"
+            fields:
+              - {label: "Item", name: "item", widget: "string"}
+          - label: "Evaluation Method"
+            name: "evaluation"
+            widget: "list"
+            fields:
+              - {label: "Item", name: "item", widget: "string"}
+          - label: "Tech Stack Tags"
+            name: "tech_stack"
+            widget: "list"
+            fields:
+              - {label: "Tag", name: "tag", widget: "string"}
+          - {label: "GitHub URL", name: "github_url", widget: "string"}
+
+  - name: "research"
+    label: "Research Interests"
+    files:
+      - name: "research"
+        label: "Research Topics"
+        file: "index.html"
+        fields:
+          - label: "Research Interests"
+            name: "interests"
+            widget: "list"
+            fields:
+              - {label: "Topic", name: "topic", widget: "string"}
+
+  - name: "certifications"
+    label: "Certifications"
+    files:
+      - name: "certifications"
+        label: "Certificates"
+        file: "index.html"
+        fields:
+          - label: "Certificates"
+            name: "certificates"
+            widget: "list"
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Issuer", name: "issuer", widget: "string"}
+              - {label: "Image", name: "image", widget: "image"}
+              - {label: "Credential URL", name: "credly_url", widget: "string"}
+
+  - name: "labs"
+    label: "Home Labs"
+    files:
+      - name: "labs"
+        label: "Lab Cards"
+        file: "index.html"
+        fields:
+          - label: "Labs"
+            name: "labs"
+            widget: "list"
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Description", name: "description", widget: "string"}
+              - {label: "Image", name: "image", widget: "image"}
+
+  - name: "contact"
+    label: "Contact Information"
+    files:
+      - name: "contact"
+        label: "Contact Details"
+        file: "index.html"
+        fields:
+          - {label: "Email", name: "email", widget: "string", pattern: ['^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$', 'Valid email required']}
+          - {label: "WhatsApp Number", name: "whatsapp", widget: "string"}
+          - {label: "LinkedIn URL", name: "linkedin", widget: "string"}
+          - {label: "GitHub URL", name: "github", widget: "string"}
+          - {label: "Credly URL", name: "credly", widget: "string"}
