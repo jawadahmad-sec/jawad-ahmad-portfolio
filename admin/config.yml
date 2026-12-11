@@ -3,6 +3,8 @@ backend:
   repo: jawadahmad-sec/jawad-ahmad-portfolio
   branch: main
   client_id: Ov23li7FqL5DFv1kOpO3
+  base_url: https://api.netlify.com
+  auth_endpoint: auth
   # Create GitHub OAuth App at: https://github.com/settings/developers
   # Homepage URL: https://jawadahmad-sec.github.io/jawad-ahmad-portfolio/
   # Authorization callback URL: https://api.netlify.com/auth/done
